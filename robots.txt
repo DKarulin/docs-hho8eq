@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://insights-iivny3.juragan89.online/sitemap.xml
